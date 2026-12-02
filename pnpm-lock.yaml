@@ -27,8 +27,8 @@ importers:
         specifier: 7.19.1
         version: 7.19.1
       '@neon/skills':
-        specifier: 3.0.11
-        version: 3.0.11
+        specifier: 3.0.10
+        version: 3.0.10
       '@neon/tools':
         specifier: 2.21.4
         version: 2.21.4(@neon/effect@0.5.13(effect@4.1.4))(effect@4.1.4)
@@ -962,8 +962,8 @@ packages:
     resolution: {integrity: sha512-4QkEuuM2kxVYsQabEUxOUXmFIIqfnKb1HlfahJ8Xp1BjlW4Ip3hpuV+85jYDzc+QP8hlld0XplMy7MJ/aDD3Ag==}
     engines: {node: '>=20.19.0'}
 
-  '@neon/skills@3.0.11':
-    resolution: {integrity: sha512-uTbD23kdnJ7CMLA5hIcaYKQw3Rq+8Dajrm87iV7scmJyl1EucHjemn2a/XZI+zOxKnjDNQSaw1htZUM8GrvwKw==}
+  '@neon/skills@3.0.10':
+    resolution: {integrity: sha512-0HMzt/53qFO+yxoBYJITu2CeOBYyHa0/r3yMNIKbBC59K4FikzcpdmgM8JJIXBLuA5w+vbKA/pH7Rrw8WY6iHw==}
 
   '@neon/tools@2.21.4':
     resolution: {integrity: sha512-ynL8tbkLd5KA14pGBCpVCM6OsXFW9oGMU9n5NYoXfyL+4/AGgmUOMysRpkey/ct43ujy0Tumuy6aiqMK9DtAXQ==}
@@ -3523,7 +3523,7 @@ snapshots:
 
   '@neon/sdk@7.19.1': {}
 
-  '@neon/skills@3.0.11': {}
+  '@neon/skills@3.0.10': {}
 
   '@neon/tools@2.21.4(@neon/effect@0.5.13(effect@4.1.4))(effect@4.1.4)':
     dependencies:
