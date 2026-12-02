@@ -2,6 +2,8 @@
 
 # [NEXT]
 
+The server serves Neon's agent skills (`neon`, `neon-postgres`, `neon-auth`, `neon-functions`, `neon-object-storage`, `neon-ai-gateway`, `neon-realtime`) and `postgres-best-practices` under the MCP Skills extension (`io.modelcontextprotocol/skills`, SEP-2640). Each file is a `skill://` resource, such as `skill://neon/SKILL.md` and `skill://neon-postgres/references/branching.md`; `skills/list` and `skills/get` return each skill's frontmatter and a manifest of its files with SHA-256 digests, and `resources/list` lists each `SKILL.md`. Connections whose grant includes the `docs` category get them, including the no-login `?category=docs` endpoint, which now also declares the `resources` capability. Their `initialize` and `server/discover` capabilities add `extensions: { "io.modelcontextprotocol/skills": {} }`.
+
 A tool call that fails with `NeonNetworkError` (no response from the Neon API, for example after a connection timeout or reset) now ends its error text with the tool's name and the next step. A read-only tool's result says the Neon MCP server already retried it and to call it again in a moment. Any other tool's result says the call may have taken effect, so the Neon MCP server did not run it again, and to check with the matching `list_`, `get_`, or `describe_` tool before calling it again. `complete_query_tuning` reports such failures as its own error and gets no such sentence.
 
 A 2025-era JSON-RPC batch of more than 100 messages is answered `400` with `-32600` (`Invalid Request: Batch must not exceed 100 messages`). Before, every message was served. A 2026-07-28 request without the `MCP-Protocol-Version` header is still served, with the version its `_meta` envelope names. Requires `@modelcontextprotocol/server` 2.4.0.
